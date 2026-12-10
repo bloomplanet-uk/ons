@@ -50,6 +50,10 @@ h1 {margin:12px 0 4px;font-size:clamp(34px,3.8vw,54px);line-height:1.3;letter-sp
 .wa:hover {background:#096435}
 .wa svg {width:22px;height:22px;flex:none}
 .note {margin:8px 0 0;color:#715e62;text-align:center;font-size:13px}
+.location {margin-top:24px;padding-top:20px;border-top:1px solid #e8e2df}
+.loc {display:flex;align-items:flex-start;gap:7px;margin:0 0 8px;color:#56464a;font-size:15px}
+.loc svg {width:18px;height:18px;margin-top:2px;flex:none;color:#805665}
+.map {display:inline-flex;min-height:44px;padding:4px 0;color:#734456;border-radius:3px;text-decoration:underline;text-underline-offset:4px}
 a:focus-visible {outline:3px solid #4c6e93;outline-offset:3px}
 @media(max-width:720px) {
   body {background:#fff}
@@ -61,6 +65,7 @@ a:focus-visible {outline:3px solid #4c6e93;outline-offset:3px}
   .details {padding:17px 3px 0}
   h1 {margin:4px 0;font-size:34px}
   .sub {margin-bottom:14px;font-size:16px}
+  .location {padding-top:14px;margin-top:16px}
 }
 </style>
 </head>
@@ -82,6 +87,12 @@ src="https://www.facebook.com/tr?id=1063805346494179&amp;ev=PageView&amp;noscrip
   </a>
   <p class="note">تُفتح محادثة واتساب مع العيادة برسالة جاهزة<br><span dir="ltr">+966 53 632 2322</span></p>
 
+  <div class="location"><p class="loc">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+    <span>عيادة أوبال – د. حنين</span>
+  </p>
+  <a class="btn map" href="https://maps.app.goo.gl/ahznpPwRdUbb3VEw5" target="_blank" rel="noopener">موقع العيادة على الخريطة</a>
+</div>
 </section>
 </main>
 </div>
